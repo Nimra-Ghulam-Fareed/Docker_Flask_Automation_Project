@@ -7,7 +7,8 @@ app = Flask(__name__)
 APP_NAME = os.getenv("APP_NAME", "Automation Engineer Project")
 APP_ENV = os.getenv("APP_ENV", "development")
 
-DATA_DIR = "/data"
+# DATA_DIR = "/data"
+DATA_DIR = os.getenv("DATA_DIR", "/data")
 COUNTER_FILE = os.path.join(DATA_DIR, "visits.txt")
 
 os.makedirs(DATA_DIR, exist_ok=True)
